@@ -74,13 +74,13 @@ function moveHare() {
     let roll = Math.floor(Math.random() * 10) + 1;
     if (roll >= 1 && roll <= 3) {
         //1-3 relaxing
-        harePosition -= 8;
+        harePosition -= 5;
     } else if (roll >= 4 && roll <= 7) {
         //4-7 small hop
         harePosition += 2;
     } else {
         //7-10 BIG HOP
-        harePosition += 5;
+        harePosition += 7;
     }
 }
 
@@ -128,8 +128,10 @@ function showResult() {
         messageE1.textContent = "It's a tie!";
     } else if (tortoisePosition >= TRACK_LENGTH) {
         messageE1.textContent = "TORTOISE WINS!!!";
+        updateScoreboard("tortoise"); // updates the scoreboard after each race
     } else if (harePosition >= TRACK_LENGTH) {
         messageE1.textContent = "HARE WINS !!!";
+        updateScoreboard("hare"); // updates the scoreboard after each race
     } else {
         messageE1.textContent = "Race stopped!";
     }
