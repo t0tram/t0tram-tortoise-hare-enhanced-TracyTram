@@ -139,7 +139,7 @@ renderTrack();
 
 // Add a Scoreboard
 const scoreboard = document.createElement("div");
-document.body.appendChild(scoreboard);
+trackE1.before(scoreboard); // Googled "How to append an element before another element"
 
 let tortoiseWins = 0;
 let hareWins = 0;
