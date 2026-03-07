@@ -136,3 +136,9 @@ function showResult() {
 }
 
 renderTrack();
+
+// Add a Scoreboard
+const scoreboard = document.createElement("div");
+document.body.appendChild(scoreboard);
+
+
