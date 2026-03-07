@@ -141,4 +141,20 @@ renderTrack();
 const scoreboard = document.createElement("div");
 document.body.appendChild(scoreboard);
 
+let tortoiseWins = 0;
+let hareWins = 0;
 
+function updateScoreboard(winner) {
+    if (winner === "tortoise") {
+        tortoiseWins++;
+    } else if (winner === "hare") {
+        hareWins++;
+    }
+
+    scoreboard.innerHTML = `
+        <h2>Scoreboard</h2>
+        <p>Tortoise Wins: ${tortoiseWins}</p>
+        <p>Hare Wins: ${hareWins}</p>
+    `;
+}
+updateScoreboard();
